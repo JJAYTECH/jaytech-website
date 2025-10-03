@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JayTech Networks Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #020024, #090979, #000);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      background: #001f3f;
+      padding: 20px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: bold;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff;
+      margin-bottom: 15px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      max-width: 1000px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      padding: 12px 20px;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      font-size: 14px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Unique Button Colors */
+    .nav-chatgpt { background: #8e44ad; }
+    .nav-roblox { background: #00aaff; }
+    .nav-shopee { background: #f76c6c; }
+    .nav-facebook { background: #1877f2; }
+    .nav-youtube { background: #ff0000; }
+    .nav-crazygames { background: #2ecc71; }
+    .nav-uc { background: #1e90ff; }
+    .nav-enrollment { background: #ff6347; }
+    .nav-lpbpisowifi { background: #2ecc71; }
+    .nav-dafoxtech { background: #f39c12; }
+    .nav-gmail { background: #e74c3c; }
+    .nav-resume { background: #00b894; } /* Resume button */
+
+    nav a:hover {
+      opacity: 0.85;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00c3ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 60px 20px;
+      gap: 50px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #00d0ff;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      color: #d0d0d0;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 1.3rem;
+      margin: 15px 0;
+      color: #ffeb3b;
+      font-style: italic;
+    }
+
+    .contact {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      color: #c0c0c0;
+    }
+
+    .contact a {
+      color: #00eaff;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+      color: #00ffcc;
+    }
+
+    .hero-image {
+      width: 300px;
+      height: 500px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 3px solid #00ffff;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 20px;
+    }
+
+    .hero-image:hover {
+      transform: scale(1.05) rotate(1deg);
+      box-shadow: 0 0 40px rgba(0, 255, 255, 0.9);
+    }
+
+    /* Resume Section */
+    .resume-section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .resume-section h2 {
+      text-align: center;
+      color: #00ffff;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    .resume-section p, li {
+      font-size: 1.1rem;
+      color: #ddd;
+      line-height: 1.8;
+    }
+
+    .resume-section strong {
+      color: #00eaff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2.2rem;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">JayTech Networks Hub</div>
+    <nav>
+      <a class="nav-chatgpt" href="https://chatgpt.com/" target="_blank">Chat GPT</a>
+      <a class="nav-roblox" href="https://www.roblox.com" target="_blank">Roblox</a>
+      <a class="nav-shopee" href="https://shopee.ph" target="_blank">Shopee</a>
+      <a class="nav-facebook" href="https://facebook.com" target="_blank">Facebook</a>
+      <a class="nav-youtube" href="https://youtube.com" target="_blank">YouTube</a>
+      <a class="nav-uc" href="https://universityofcebu.instructure.com" target="_blank">University of Cebu</a>
+      <a class="nav-enrollment" href="https://enrollment.uc.edu.ph" target="_blank">UC Enrollment</a>
+      <a class="nav-lpbpisowifi" href="http://lpbpisowifi.com" target="_blank">LPB PisoWiFi</a>
+      <a class="nav-dafoxtech" href="http://dafoxtech.com" target="_blank">DafoxTech</a>
+      <a class="nav-gmail" href="https://mail.google.com" target="_blank">Gmail</a>
+     <a class="nav-resume" href="resume.html" target="_blank">Resume</a>
+
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>JayTech Networks Hub</h1>
+      <p><strong>Owned by JayR Cañete</strong></p>
+      <p class="tagline">“Affordable Tech Solutions for Everyone — From PisoWiFi to Repairs.”</p>
+      <p>
+        We build PisoWiFi Machines, DafoxTech Machines<br>
+        <strong>Cisco Certified · Computer & Cellphone Technician</strong><br>
+        Bachelor of Science in Information Technology
+      </p>
+
+      <div class="contact">
+        📱 <strong>Contact:</strong> 
+        <a href="tel:09635205869">0963-520-5869</a> / 
+        <a href="tel:09300944967">0930-094-4967</a><br>
+        📧 <strong>Email:</strong> <a href="mailto:jayrcanete123@gmail.com">jayrcanete123@gmail.com</a><br>
+        👍 <strong>Facebook:</strong> <a href="https://facebook.com/bordz.jay.119011" target="_blank">Cañete Jay-R</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/jr.png" alt="JayR Cañete - Owner" />
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="resume-section">
+   
